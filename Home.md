@@ -10,3 +10,7 @@ KD-Cloudlet comprises a total of 7 GitHub projects:
 - [android-logger](https://github.com/SEI-AMS/android-logger) ([SLF4J](http://slf4j.org/) Logger for Android)
 - [speech-server](https://github.com/SEI-AMS/speech-server) (Test server: Speech Recognition Server based on [Sphinx](http://cmusphinx.sourceforge.net/))
 - [speech-android](https://github.com/SEI-AMS/speech-android) (Test client: Speech Recognition Client)
+
+# client-lib
+
+client-lib is a JAVA REST client library that is used by the [Cloudlet Client] (https://github.com/SEI-AMS/cloudlet-client) to interact with a Cloudlet Server.
