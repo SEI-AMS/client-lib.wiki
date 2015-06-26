@@ -14,3 +14,6 @@ KD-Cloudlet comprises a total of 7 GitHub projects:
 # client-lib
 
 client-lib is a JAVA REST client library that is used by the [Cloudlet Client] (https://github.com/SEI-AMS/cloudlet-client) to interact with a Cloudlet Server.
+
+It current implements the following commands
+- Get App: Downloads an app from the App repository managed by the Cloudlet Manager
