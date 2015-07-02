@@ -17,7 +17,7 @@ client-lib is a JAVA REST client library that is used by client-lib-android (htt
 
 It currently implements the following commands:
 - Get Metadata: Returns cloudlet metadata, such as CPU load, available RAM, etc.
-- Get App List: Retrieves the list of all apps that matches a set of optional search criteria that include OS Name, OS Version, and Keywords (tags)
+- Get App List: Retrieves the list of all apps that match a set of optional search criteria that include OS Name, OS Version, and Keywords (tags)
 - Get App: Returns an app (APK file) with a given App ID from the App Repository managed by the Cloudlet Manager
 - Get Services: Returns the list of the IDs of all Services available on a cloudlet
 - Start Service VM: Starts a Service VM for a Service with the given ID
