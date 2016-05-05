@@ -11,6 +11,7 @@ KD-Cloudlet comprises a total of 7 GitHub projects:
 - [speech-server](https://github.com/SEI-AMS/speech-server) (Test server: Speech Recognition Server based on [Sphinx](http://cmusphinx.sourceforge.net/))
 - [speech-android](https://github.com/SEI-AMS/speech-android) (Test client: Speech Recognition Client)
 
+[Release Information](https://github.com/SEI-AMS/pycloud/wiki/Release-Information)
 # client-lib
 
 client-lib is a JAVA REST client library that is used by client-lib-android (https://github.com/SEI-AMS/client-lib-android) to interact with a Cloudlet Server using commands sent via a REST interface. 
